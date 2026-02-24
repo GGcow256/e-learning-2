@@ -1,0 +1,33 @@
+# --- WordPress 核心 ---
+# 既然您想保留核心文件，我们不排除 wp-admin 和 wp-includes
+
+# --- 敏感配置文件 ---
+wp-config.php
+.htaccess
+.htaccess.bk
+
+# --- WordPress 内容 (wp-content) ---
+# 排除所有内容，然后通过白名单保留主题和插件
+wp-content/uploads/
+wp-content/uploads-webpc/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/cache/
+wp-content/litespeed/
+wp-content/mmd-cache/
+wp-content/mmd-conf/
+
+# 备份与暂存目录 (来自 WPvivid 等插件)
+wp-content/wpvividbackups/
+wp-content/wpvivid_staging/
+wp-content/wpvivid_uploads/
+
+# --- 系统与日志 ---
+*.log
+error_log
+.DS_Store
+Thumbs.db
+
+# --- 开发冗余 ---
+node_modules/
+.sass-cache/
